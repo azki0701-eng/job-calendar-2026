@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(180deg, #f0f4ff, #ffffff);
+}
+
+/* ヘッダー */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+header button {
+  font-size: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* カレンダー */
+#calendar-wrapper {
+  overflow: hidden;
+}
+
+#calendar {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.month {
+  min-width: 100%;
+  padding: 20px;
+}
+
+.weekdays,
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+}
+
+.weekdays div {
+  font-weight: bold;
+  color: #666;
+}
+
+.day {
+  margin: 6px;
+  padding: 18px 0;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+}
+
+/* ✅ 保存済みの日 */
+.day.has-data {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  font-weight: bold;
+}
+
+.day:hover {
+  background: #e6f0ff;
+}
+
+/* エディタ */
+#editor {
+  padding: 25px;
+}
+
+textarea {
+  width: 100%;
+  height: 110px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+#save {
+  width: 100%;
+  background: linear-gradient(135deg, #5b86e5, #36d1dc);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 14px;
+  font-size: 16px;
+}
+
+/* モーダル */
+#modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#modalContent {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  width: 80%;
+  max-width: 420px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.hidden {
+  display: none;
+}

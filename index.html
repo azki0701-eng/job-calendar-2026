@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>2026 就活カレンダー</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="就活カレンダー">
+
+</head>
+<body>
+
+  <header>
+    <button id="prev">◀</button>
+    <h1 id="monthTitle"></h1>
+    <button id="next">▶</button>
+  </header>
+
+  <div id="calendar-wrapper">
+    <div id="calendar"></div>
+  </div>
+
+  <section id="editor">
+    <h2 id="selectedDate">日付を選択</h2>
+
+    <label>📌 予定</label>
+    <textarea id="schedule"></textarea>
+
+    <label>📖 日記</label>
+    <textarea id="diary"></textarea>
+
+    <button id="save">保存</button>
+  </section>
+
+  <!-- モーダル -->
+  <div id="modal" style="display:none;">
+    <div id="modalContent">
+      <h3 id="modalDate"></h3>
+      <p id="modalSchedule"></p>
+      <p id="modalDiary"></p>
+      <button id="closeModal">閉じる</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
